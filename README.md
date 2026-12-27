@@ -2,7 +2,7 @@
 
 Computer Engineering student at the University of Mumbai, interested in Python development, Data Science, Machine Learning, and practical AI applications.
 
-This repository brings together my hands-on projects, internship assignments, and academic work.
+This repository brings together hands-on projects, internship assignments, and academic work.
 
 ## Technical Skills
 - **Programming:** Python, SQL
@@ -13,66 +13,59 @@ This repository brings together my hands-on projects, internship assignments, an
 
 ## Featured Projects
 
-### Fraud Detection & Risk Intelligence System
-Machine-learning system for identifying fraudulent credit-card transactions in a highly imbalanced dataset.
+| Project | Overview | Status |
+|---|---|---|
+| [Fraud Detection & Risk Intelligence](Fraud-Detection/README.md) | Imbalanced credit-card fraud classification, Random Forest evaluation, FastAPI prediction service | Model and API implementation completed; source consolidation pending |
+| [Smart Waste Classification](Smart-Waste-Classification/README.md) | Deep-learning image classification using Garbage Classification V2 | Completed |
+| [Football NLP & Sentiment Analysis](Football-NLP/README.md) | Football text analysis and positive/negative/neutral sentiment exploration | Workstream; implementation details being consolidated |
+| [Enterprise Insight Engine](Enterprise-Insight-Engine/README.md) | Academic enterprise RAG project over workplace knowledge sources | In development |
+
+### Fraud Detection — reported model results
 - Dataset: 284,807 transactions, including 492 fraud cases.
 - Models: Logistic Regression and Random Forest.
-- Reported Random Forest results: ROC-AUC **0.9807**, Average Precision **0.8556**, F1-score **0.8410** at threshold 0.50.
-- FastAPI service with `/`, `/health`, and `/predict` endpoints.
-- **Status:** Model development and API implementation completed; source files are being consolidated for this portfolio.
+- Random Forest: ROC-AUC **0.9807**, Average Precision **0.8556**, F1-score **0.8410** at threshold 0.50.
+- FastAPI endpoints: `/`, `/health`, and `/predict`.
 
-### Smart Waste Classification
-Deep-learning image-classification project.
+### Smart Waste Classification — reported results
 - Dataset: Garbage Classification V2 (standardized_384), 5,599 images at 384 × 384.
-- Validation accuracy: **83.21%**; test accuracy: **81.43%**.
-- **Status:** Completed.
-
-### Football NLP & Sentiment Analysis
-NLP workstream for football-related social-media text and positive, negative, and neutral sentiment. Techniques explored include preprocessing, tokenisation, stop-word removal, TF-IDF, and classical ML classifiers.
-- **Status:** Implementation files and final project details are being consolidated.
-
-### Enterprise Insight Engine
-Academic project exploring enterprise RAG over email, Slack, Jira, GitHub, Drive, and Confluence. Planned components include FastAPI, PostgreSQL, pgvector, embeddings, and knowledge-graph relationships.
-- **Status:** In development.
+- Validation accuracy: **83.21%**.
+- Test accuracy: **81.43%**.
 
 ## InAmigos Foundation — AI & ML Internship
 
-Completed four internship tasks:
+I completed four internship tasks covering foundational concepts, real-world applications, image classification, and practical notebook demonstrations.
 
-### Task 1 — AI & ML Fundamentals
-Introduction to AI, ML, Deep Learning, and supervised, unsupervised, and reinforcement learning.
+**[Open the complete InAmigos internship folder](InAmigos-Internship/README.md)**
 
-### Task 2 — Real-World AI/ML Applications
-Exploration of practical AI/ML use cases and real-world problem-solving applications.
+- **Task 1 — AI & ML Fundamentals:** AI, ML, Deep Learning, supervised, unsupervised, and reinforcement learning.
+- **Task 2 — Real-World Applications:** Exploration of practical AI/ML use cases.
+- **Task 3 — Machine Learning Model Exploration:** Google Teachable Machine image classification with Plastic, Paper, Metal, and Glass classes.
+- **Task 4 — AI & ML in the Real World:** Five Jupyter Notebook demonstrations:
+  1. Smart Agriculture — Crop Disease Detection
+  2. Healthcare — Early Diabetes Risk Prediction
+  3. Education — Personalised Learning Recommendation
+  4. Transportation — Traffic Congestion Prediction
+  5. Environment — Air Quality Prediction
 
-### Task 3 — Machine Learning Model Exploration
-Hands-on image classification using **Google Teachable Machine** with four classes: Plastic, Paper, Metal, and Glass. The workflow included preparing image examples, training the standard image model, and testing unseen images.
-
-### Task 4 — AI & ML in the Real World
-Five Jupyter Notebook demonstrations:
-1. Smart Agriculture — Crop Disease Detection
-2. Healthcare — Early Diabetes Risk Prediction
-3. Education — Personalised Learning Recommendation
-4. Transportation — Traffic Congestion Prediction
-5. Environment — Air Quality Prediction
-
-The healthcare notebook is an educational demonstration, not a medical diagnostic tool.
+Task 3 Teachable Machine is separate from the Smart Waste Classification project. Task 4's fifth notebook is Air Quality Prediction; the written report separately proposes Smart Waste Segregation and Collection as an idea.
 
 ## Repository Structure
 
-    AI-ML-Portfolio/
-    ├── InAmigos-Internship/
-    │   ├── Task-1-AI-ML-Fundamentals/
-    │   ├── Task-2-Real-World-Applications/
-    │   ├── Task-3-Teachable-Machine/
-    │   └── Task-4-AI-ML-in-the-Real-World/
-    ├── Fraud-Detection/
-    ├── Smart-Waste-Classification/
-    ├── Football-NLP/
-    └── Enterprise-Insight-Engine/
-
-Project source files and supporting documentation will be added as they are consolidated.
+```text
+AI-ML-Portfolio/
+├── InAmigos-Internship/
+│   ├── Task-1-AI-ML-Fundamentals/
+│   ├── Task-2-Real-World-Applications/
+│   ├── Task-3-Teachable-Machine/
+│   └── Task-4-AI-ML-in-the-Real-World/
+├── Fraud-Detection/
+├── Smart-Waste-Classification/
+├── Football-NLP/
+└── Enterprise-Insight-Engine/
+```
 
 ## Connect
 - **GitHub:** [shreyashukla3804-datascience](https://github.com/shreyashukla3804-datascience)
 - **LinkedIn:** [Shreya Shukla](https://www.linkedin.com/in/shreya-shukla-582490366)
+
+*Note: Project metrics are the results recorded during development. Source code, datasets, and deployment artifacts are being added as the original project files are consolidated. Educational healthcare predictions are not medical diagnoses.*
